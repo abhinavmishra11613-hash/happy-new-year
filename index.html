@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A special New Year greeting for Rijak - Let's make 2026 magical together!">
+    <title>Happy New Year 2026 - For Rijak 💖</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Initial Black Screen with Unlock Button -->
+    <div id="unlock-screen" class="unlock-screen">
+        <div class="unlock-content">
+            <div class="sparkle-container">
+                <span class="sparkle">✨</span>
+                <span class="sparkle">✨</span>
+                <span class="sparkle">✨</span>
+            </div>
+            <h2 class="unlock-title">Something Special Awaits...</h2>
+            <button id="unlock-btn" class="unlock-btn">
+                <span class="btn-text">Click to Unlock 2026</span>
+                <span class="btn-icon">🔓</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Main Content (Hidden Initially) -->
+    <div id="main-content" class="main-content hidden">
+        <!-- Confetti Canvas -->
+        <canvas id="confetti-canvas"></canvas>
+
+        <!-- Floating Hearts Background -->
+        <div class="floating-hearts" id="floating-hearts"></div>
+
+        <!-- Main Greeting Container -->
+        <div class="greeting-container">
+            <h1 class="year-title">
+                <span class="title-word">Happy</span>
+                <span class="title-word">New</span>
+                <span class="title-word">Year</span>
+                <span class="title-word year-2026">2026</span>
+            </h1>
+
+            <!-- Photo Section -->
+            <div class="photo-wrapper" id="photo-wrapper">
+                <div class="photo-glow"></div>
+                <img src="rijak.jpeg" alt="Rijak" class="rijak-photo" id="rijak-photo">
+                <div class="heart-overlay">💖</div>
+            </div>
+
+            <!-- Message Section -->
+            <div class="message-container">
+                <p class="typewriter-text" id="typewriter-text"></p>
+                <span class="cursor" id="cursor">|</span>
+            </div>
+
+            <!-- Footer -->
+            <div class="footer-hearts">
+                <span>💕</span>
+                <span>Forever Yours</span>
+                <span>💕</span>
+            </div>
+
+            <!-- Surprise Gift Section -->
+            <div class="surprise-section" id="surprise-section">
+                <button id="surprise-btn" class="surprise-btn">
+                    <span class="gift-icon">🎁</span>
+                    <span class="surprise-text">Open Your Surprise Gift</span>
+                    <span class="gift-icon">🎁</span>
+                </button>
+
+                <!-- Surprise Message Container -->
+                <div class="surprise-message-container" id="surprise-message-container">
+                    <div class="love-letter">
+                        <div class="letter-line" data-line="1">Happy New Year, my love! 💖</div>
+                        <div class="letter-line" data-line="2">You made my last year very special by spawning from
+                            somewhere! ✨</div>
+                        <div class="letter-line" data-line="3">I enjoyed every moment with you. 🥰</div>
+                        <div class="letter-line" data-line="4">Hope this new year brings a lot of happiness in your
+                            life! 🌟</div>
+                        <div class="letter-line" data-line="5">Seeing you happy makes me happy too! 💕</div>
+                        <div class="letter-line" data-line="6">Beginning this new year with you... 🎉</div>
+                        <div class="letter-line" data-line="7">Hope this year brings a lot of cute moments in our small
+                            world! 🦋</div>
+                        <div class="letter-line" data-line="8">Once again, Happy New Year, meri jaan! 💝🎊</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Background Music (Placeholder) -->
+    <audio id="bg-music" loop>
+        <!-- Add your music file here -->
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
